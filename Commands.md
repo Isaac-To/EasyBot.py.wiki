@@ -17,6 +17,6 @@ Returns a link & qrcode to invite the bot
 Returns the latency between the bot and discord's servers
 ### serverinfo
 Returns information about the server in which the command was called like id, # of channels, # of nitro boosters, # of members, location, creation date, owner id and explicit filter levels
-## Misc command
+## Misc commands
 ### makeyourownbot
 Returns the link back to the github page for EasyBot if a person wishes to make their own bot as well
