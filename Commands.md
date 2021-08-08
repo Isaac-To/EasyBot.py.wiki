@@ -1,4 +1,4 @@
-# These are the commands that come built into EasyBot.py (including plugintools)
+# These are the commands that come built into every EasyBot.py bot (including plugintools & servertools)
 ## Admin Commands
 ### botgrowth
 This command gives tips to the admin about what they can do to increase the reach of their bot
